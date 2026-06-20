@@ -1,0 +1,44 @@
+# Dependências instaladas pelo npm/yarn/pnpm
+node_modules/
+
+# Saída gerada pelo Style Dictionary (é gerada localmente com `npm run tokens:build`)
+build/
+
+# Arquivos de log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Variáveis de ambiente / segredos
+.env
+.env.local
+.env.*.local
+
+# Caches
+.npm
+.eslintcache
+.cache/
+
+# Cobertura de testes
+coverage/
+
+# Arquivos de sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# Configurações de editores/IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Configurações locais do Claude Code (específicas da máquina de cada pessoa)
+.claude/settings.local.json

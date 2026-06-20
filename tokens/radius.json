@@ -1,0 +1,23 @@
+{
+  "radius": {
+    "$type": "dimension",
+    "$description": "Escala de border-radius usada para arredondar cantos de componentes.",
+
+    "sm": {
+      "$value": "4px",
+      "$description": "Arredondamento sutil. Uso típico: inputs e badges pequenos."
+    },
+    "md": {
+      "$value": "8px",
+      "$description": "Arredondamento padrão. Uso típico: botões e cards."
+    },
+    "lg": {
+      "$value": "16px",
+      "$description": "Arredondamento amplo. Uso típico: modais e painéis grandes."
+    },
+    "pill": {
+      "$value": "9999px",
+      "$description": "Arredondamento total (formato de pílula). Uso típico: tags e botões totalmente arredondados."
+    }
+  }
+}

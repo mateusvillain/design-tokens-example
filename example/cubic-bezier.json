@@ -1,0 +1,17 @@
+{
+  "cubic-bezier": {
+    "$type": "cubicBezier",
+    "linear": {
+      "$value": [0, 0, 1, 1],
+      "$description": "Progressão constante, sem aceleração nem desaceleração."
+    },
+    "ease-in-out": {
+      "$value": [0.42, 0, 0.58, 1],
+      "$description": "Curva padrão de aceleração e desaceleração suaves."
+    },
+    "bounce": {
+      "$value": [0.68, -0.55, 0.27, 1.55],
+      "$description": "Curva com efeito de recuo (bounce), usando coordenadas Y fora do intervalo [0-1]."
+    }
+  }
+}

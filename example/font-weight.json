@@ -1,0 +1,13 @@
+{
+  "font-weight": {
+    "$type": "fontWeight",
+    "regular": {
+      "$value": 400,
+      "$description": "Peso regular, definido pelo número OpenType."
+    },
+    "bold": {
+      "$value": "bold",
+      "$description": "Peso negrito, definido pela palavra-chave alias (equivalente a 700)."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "color": {
+    "$type": "color",
+    "brand-primary": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.0078, 0.5176, 0.7804],
+        "alpha": 1,
+        "hex": "#0284c7"
+      },
+      "$description": "Cor primária da marca, no espaço sRGB, com fallback hexadecimal."
+    },
+    "brand-primary-oklch": {
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [0.6, 0.15, 220]
+      },
+      "$description": "A mesma cor primária representada em OKLCH. O 'alpha' é omitido e assume o padrão 1."
+    },
+    "overlay-scrim": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0, 0, 0],
+        "alpha": 0.48,
+        "hex": "#000000"
+      },
+      "$description": "Camada de sobreposição semitransparente, usada atrás de modais."
+    }
+  }
+}

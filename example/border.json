@@ -1,0 +1,43 @@
+{
+  "color": {
+    "$type": "color",
+    "neutral": {
+      "text": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.0588, 0.0902, 0.1647],
+          "alpha": 1,
+          "hex": "#0f172a"
+        },
+        "$description": "Cor de texto padrão sobre superfícies claras."
+      }
+    }
+  },
+  "dimension": {
+    "$type": "dimension",
+    "border-width": {
+      "thin": {
+        "$value": { "value": 1, "unit": "px" },
+        "$description": "Espessura fina, usada na maioria das bordas."
+      }
+    }
+  },
+  "stroke-style": {
+    "$type": "strokeStyle",
+    "solid": {
+      "$value": "solid",
+      "$description": "Traço contínuo padrão."
+    }
+  },
+  "border": {
+    "$type": "border",
+    "card": {
+      "$value": {
+        "color": "{color.neutral.text}",
+        "width": "{dimension.border-width.thin}",
+        "style": "{stroke-style.solid}"
+      },
+      "$description": "Borda padrão para componentes do tipo card, composta por referências a outros tokens."
+    }
+  }
+}

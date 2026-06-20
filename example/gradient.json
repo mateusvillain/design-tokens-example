@@ -1,0 +1,34 @@
+{
+  "color": {
+    "$type": "color",
+    "brand": {
+      "primary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.0078, 0.5176, 0.7804],
+          "alpha": 1,
+          "hex": "#0284c7"
+        },
+        "$description": "Cor primária da marca, usada como primeira parada do gradiente."
+      }
+    }
+  },
+  "gradient": {
+    "$type": "gradient",
+    "ocean": {
+      "$value": [
+        { "color": "{color.brand.primary}", "position": 0 },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [0.0235, 0.7137, 0.8314],
+            "alpha": 1,
+            "hex": "#06b6d4"
+          },
+          "position": 1
+        }
+      ],
+      "$description": "Gradiente linear do azul primário da marca para ciano."
+    }
+  }
+}

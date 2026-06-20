@@ -1,0 +1,17 @@
+{
+  "number": {
+    "$type": "number",
+    "opacity-disabled": {
+      "$value": 0.38,
+      "$description": "Fator de opacidade de componentes desativados."
+    },
+    "line-height-tight": {
+      "$value": 1.2,
+      "$description": "Multiplicador de altura de linha para títulos grandes."
+    },
+    "elevation-index": {
+      "$value": -1,
+      "$description": "Índice ordenado negativo, usado em camadas atrás do plano padrão."
+    }
+  }
+}

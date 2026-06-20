@@ -1,0 +1,58 @@
+{
+  "typography": {
+    "font-family": {
+      "$type": "fontFamily",
+      "sans": {
+        "$value": ["Inter", "system-ui", "-apple-system", "sans-serif"],
+        "$description": "Pilha padrão de fontes sem serifa, usada na maior parte da interface."
+      },
+      "mono": {
+        "$value": ["Fira Code", "Consolas", "monospace"],
+        "$description": "Pilha de fontes monoespaçadas, usada para exibir código."
+      }
+    },
+
+    "font-weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "medium": { "$value": 500 },
+      "bold": { "$value": 700 }
+    },
+
+    "font-size": {
+      "$type": "dimension",
+      "sm": {
+        "$value": "14px",
+        "$description": "Uso típico: textos auxiliares e legendas."
+      },
+      "base": {
+        "$value": "16px",
+        "$description": "Tamanho padrão de texto de corpo."
+      },
+      "lg": {
+        "$value": "20px",
+        "$description": "Uso típico: subtítulos."
+      },
+      "xl": {
+        "$value": "24px",
+        "$description": "Uso típico: títulos."
+      }
+    },
+
+    "line-height": {
+      "$type": "number",
+      "tight": {
+        "$value": 1.2,
+        "$description": "Uso típico: títulos grandes, onde linhas mais próximas ficam mais legíveis."
+      },
+      "normal": {
+        "$value": 1.5,
+        "$description": "Uso típico: texto de corpo."
+      },
+      "relaxed": {
+        "$value": 1.75,
+        "$description": "Uso típico: blocos de texto longos, para facilitar a leitura."
+      }
+    }
+  }
+}

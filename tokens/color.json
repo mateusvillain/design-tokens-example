@@ -1,0 +1,58 @@
+{
+  "color": {
+    "$type": "color",
+    "base": {
+      "$description": "Paleta bruta de cores. Não deve ser usada diretamente em componentes — sirva-se dela apenas através dos tokens semânticos abaixo.",
+      "blue": {
+        "500": { "$value": "#2563eb" },
+        "600": { "$value": "#1d4ed8" }
+      },
+      "violet": {
+        "500": { "$value": "#7c3aed" }
+      },
+      "green": {
+        "500": { "$value": "#16a34a" }
+      },
+      "amber": {
+        "500": { "$value": "#f59e0b" }
+      },
+      "red": {
+        "500": { "$value": "#dc2626" }
+      },
+      "slate": {
+        "50": { "$value": "#f8fafc" },
+        "900": { "$value": "#0f172a" }
+      },
+      "white": { "$value": "#ffffff" }
+    },
+
+    "primary": {
+      "$value": "{color.base.blue.500}",
+      "$description": "Cor principal da marca. Usada em botões primários, links e elementos de destaque."
+    },
+    "secondary": {
+      "$value": "{color.base.violet.500}",
+      "$description": "Cor secundária. Usada em elementos de apoio à cor primária."
+    },
+    "success": {
+      "$value": "{color.base.green.500}",
+      "$description": "Indica sucesso, confirmação ou conclusão de uma ação."
+    },
+    "warning": {
+      "$value": "{color.base.amber.500}",
+      "$description": "Indica alerta ou necessidade de atenção do usuário."
+    },
+    "error": {
+      "$value": "{color.base.red.500}",
+      "$description": "Indica erro, falha ou ação destrutiva."
+    },
+    "surface": {
+      "$value": "{color.base.white}",
+      "$description": "Cor de fundo padrão de superfícies como cards, modais e painéis."
+    },
+    "text": {
+      "$value": "{color.base.slate.900}",
+      "$description": "Cor padrão para textos sobre superfícies claras."
+    }
+  }
+}

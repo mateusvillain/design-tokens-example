@@ -1,0 +1,29 @@
+{
+  "font-family": {
+    "$type": "fontFamily",
+    "sans": {
+      "$value": ["Inter", "system-ui", "-apple-system", "sans-serif"],
+      "$description": "Pilha padrão de fontes sem serifa."
+    }
+  },
+  "font-weight": {
+    "$type": "fontWeight",
+    "bold": {
+      "$value": 700,
+      "$description": "Peso de fonte negrito."
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "h1": {
+      "$value": {
+        "fontFamily": "{font-family.sans}",
+        "fontWeight": "{font-weight.bold}",
+        "fontSize": { "value": 32, "unit": "px" },
+        "lineHeight": 1.25,
+        "letterSpacing": { "value": -0.64, "unit": "px" }
+      },
+      "$description": "Estilo tipográfico para títulos de primeiro nível (h1)."
+    }
+  }
+}

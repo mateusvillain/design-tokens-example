@@ -1,0 +1,17 @@
+{
+  "duration": {
+    "$type": "duration",
+    "instant": {
+      "$value": { "value": 0, "unit": "ms" },
+      "$description": "Sem atraso, usado como delay padrão."
+    },
+    "fast": {
+      "$value": { "value": 150, "unit": "ms" },
+      "$description": "Duração rápida para micro-interações."
+    },
+    "slow": {
+      "$value": { "value": 0.6, "unit": "s" },
+      "$description": "Duração lenta, expressa em segundos."
+    }
+  }
+}

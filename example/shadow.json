@@ -1,0 +1,49 @@
+{
+  "color": {
+    "$type": "color",
+    "shadow": {
+      "soft": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0, 0, 0],
+          "alpha": 0.1,
+          "hex": "#000000"
+        },
+        "$description": "Preto semitransparente usado como base de sombras leves."
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "medium": {
+      "$value": {
+        "color": "{color.shadow.soft}",
+        "offsetX": { "value": 0, "unit": "px" },
+        "offsetY": { "value": 4, "unit": "px" },
+        "blur": { "value": 6, "unit": "px" },
+        "spread": { "value": 0, "unit": "px" }
+      },
+      "$description": "Sombra projetada única (objeto), usada em cards e elevações secundárias."
+    },
+    "elevated": {
+      "$value": [
+        {
+          "color": { "colorSpace": "srgb", "components": [0, 0, 0], "alpha": 0.2, "hex": "#000000" },
+          "offsetX": { "value": 0, "unit": "px" },
+          "offsetY": { "value": 1, "unit": "px" },
+          "blur": { "value": 2, "unit": "px" },
+          "spread": { "value": 0, "unit": "px" }
+        },
+        {
+          "color": { "colorSpace": "srgb", "components": [0, 0, 0], "alpha": 0.12, "hex": "#000000" },
+          "offsetX": { "value": 0, "unit": "px" },
+          "offsetY": { "value": 8, "unit": "px" },
+          "blur": { "value": 16, "unit": "px" },
+          "spread": { "value": 0, "unit": "px" },
+          "inset": false
+        }
+      ],
+      "$description": "Composição de duas camadas de sombra (array), usada em elementos de alta elevação como menus flutuantes."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "dimension": {
+    "$type": "dimension",
+    "spacing-md": {
+      "$value": { "value": 16, "unit": "px" },
+      "$description": "Espaçamento médio padrão, em pixels."
+    },
+    "spacing-md-rem": {
+      "$value": { "value": 1, "unit": "rem" },
+      "$description": "Mesmo espaçamento médio, expresso em rem (escalável com a fonte raiz)."
+    }
+  }
+}

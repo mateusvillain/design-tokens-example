@@ -1,0 +1,76 @@
+{
+  "spacing": {
+    "$type": "dimension",
+    "$description": "Escala de espaçamento. O $type 'dimension' definido aqui é herdado por todos os tokens filhos que não declararem o próprio $type.",
+    "sm": {
+      "$value": { "value": 8, "unit": "px" },
+      "$description": "Espaçamento pequeno (herda o $type 'dimension' do grupo)."
+    },
+    "md": {
+      "$value": { "value": 16, "unit": "px" }
+    },
+    "icon-gap-legacy": {
+      "$value": { "value": 4, "unit": "px" },
+      "$description": "Espaçamento legado entre ícone e texto.",
+      "$deprecated": "Descontinuado em favor de spacing.sm. Será removido na próxima major version."
+    }
+  },
+
+  "spacing-compact": {
+    "$extends": "{spacing}",
+    "$description": "Variante compacta da escala de espaçamento: herda todos os tokens de 'spacing' (incluindo o $type 'dimension') via deep merge e sobrescreve apenas 'md'.",
+    "md": {
+      "$value": { "value": 12, "unit": "px" }
+    }
+  },
+
+  "color": {
+    "$type": "color",
+    "brand": {
+      "primary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.0078, 0.5176, 0.7804],
+          "alpha": 1,
+          "hex": "#0284c7"
+        },
+        "$description": "Cor principal da marca.",
+        "$extensions": {
+          "com.figma.styleId": "S:1a2b3c4d5e6f",
+          "com.style-dictionary.comment": "Sincronizada com o estilo 'Brand/Primary' do Figma."
+        }
+      },
+      "primary-old": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.0392, 0.4392, 0.8627],
+          "alpha": 1,
+          "hex": "#0a70dc"
+        },
+        "$description": "Tonalidade antiga da cor primária, mantida apenas por compatibilidade.",
+        "$deprecated": true
+      }
+    }
+  },
+
+  "color-experimental": {
+    "$description": "Paleta experimental em fase de testes.",
+    "$deprecated": "Todo este grupo está sendo descontinuado; use 'color' em vez disso. Tokens filhos herdam este status automaticamente.",
+    "$extensions": {
+      "com.detach.experiment": {
+        "flag": "new-palette-2026",
+        "owner": "design-systems-team"
+      }
+    },
+    "accent": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.9098, 0.1176, 0.3882],
+        "alpha": 1,
+        "hex": "#e81e63"
+      },
+      "$description": "Cor de destaque experimental (declara o próprio $type, já que o grupo pai não define um)."
+    }
+  }
+}

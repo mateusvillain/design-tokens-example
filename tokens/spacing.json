@@ -1,0 +1,27 @@
+{
+  "spacing": {
+    "$type": "dimension",
+    "$description": "Escala de espaçamento usada em margins, paddings e gaps em toda a interface.",
+
+    "xs": {
+      "$value": "4px",
+      "$description": "Espaçamento mínimo. Uso típico: entre ícone e texto."
+    },
+    "sm": {
+      "$value": "8px",
+      "$description": "Espaçamento pequeno. Uso típico: padding interno de botões."
+    },
+    "md": {
+      "$value": "16px",
+      "$description": "Espaçamento padrão. Uso típico: padding de cards e espaçamento entre elementos de um formulário."
+    },
+    "lg": {
+      "$value": "24px",
+      "$description": "Espaçamento grande. Uso típico: espaçamento entre seções de uma página."
+    },
+    "xl": {
+      "$value": "32px",
+      "$description": "Espaçamento extra grande. Uso típico: margens externas de layout."
+    }
+  }
+}

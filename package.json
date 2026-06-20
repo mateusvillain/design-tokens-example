@@ -1,0 +1,17 @@
+{
+  "name": "design-tokens-example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "tokens:build": "style-dictionary build --config style-dictionary.config.js",
+    "tokens:clean": "style-dictionary clean --config style-dictionary.config.js"
+  },
+  "keywords": [],
+  "author": "Mateus Villain",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "style-dictionary": "^5.4.4"
+  }
+}

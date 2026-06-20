@@ -1,0 +1,31 @@
+{
+  "duration": {
+    "$type": "duration",
+    "instant": {
+      "$value": { "value": 0, "unit": "ms" },
+      "$description": "Sem atraso, usado como delay padrão."
+    },
+    "fast": {
+      "$value": { "value": 150, "unit": "ms" },
+      "$description": "Duração rápida para micro-interações."
+    }
+  },
+  "cubic-bezier": {
+    "$type": "cubicBezier",
+    "linear": {
+      "$value": [0, 0, 1, 1],
+      "$description": "Progressão constante, sem aceleração nem desaceleração."
+    }
+  },
+  "transition": {
+    "$type": "transition",
+    "fade": {
+      "$value": {
+        "duration": "{duration.fast}",
+        "delay": "{duration.instant}",
+        "timingFunction": "{cubic-bezier.linear}"
+      },
+      "$description": "Transição suave e rápida de esvanecimento linear."
+    }
+  }
+}

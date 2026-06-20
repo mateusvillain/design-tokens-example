@@ -1,0 +1,13 @@
+{
+  "font-family": {
+    "$type": "fontFamily",
+    "sans": {
+      "$value": ["Inter", "system-ui", "-apple-system", "sans-serif"],
+      "$description": "Pilha de fontes (array), ordenada da mais preferida para a menos preferida."
+    },
+    "display": {
+      "$value": "Georgia",
+      "$description": "Fonte única (string simples), sem pilha de fallback."
+    }
+  }
+}

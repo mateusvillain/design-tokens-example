@@ -1,0 +1,19 @@
+{
+  "stroke-style": {
+    "$type": "strokeStyle",
+    "solid": {
+      "$value": "solid",
+      "$description": "Traço contínuo padrão (valor string, palavra-chave)."
+    },
+    "dashed-custom": {
+      "$value": {
+        "dashArray": [
+          { "value": 8, "unit": "px" },
+          { "value": 4, "unit": "px" }
+        ],
+        "lineCap": "round"
+      },
+      "$description": "Traço tracejado customizado (valor objeto), com extremidades arredondadas."
+    }
+  }
+}
