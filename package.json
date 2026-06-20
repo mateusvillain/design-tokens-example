@@ -1,15 +1,27 @@
 {
   "name": "design-tokens-example",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Exemplo didático de Design Tokens (sintaxe W3C DTCG) com Style Dictionary, usado para fins de aprendizado.",
   "scripts": {
     "tokens:build": "style-dictionary build --config style-dictionary.config.js",
     "tokens:clean": "style-dictionary clean --config style-dictionary.config.js"
   },
-  "keywords": [],
-  "author": "Mateus Villain",
-  "license": "ISC",
+  "keywords": [
+    "design-tokens",
+    "style-dictionary",
+    "design-system",
+    "dtcg"
+  ],
+  "author": "Mateus Villain <mateus@mateusvillain.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mateusvillain/design-tokens-example.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mateusvillain/design-tokens-example/issues"
+  },
+  "homepage": "https://github.com/mateusvillain/design-tokens-example#readme",
   "type": "commonjs",
   "devDependencies": {
     "style-dictionary": "^5.4.4"

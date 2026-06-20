@@ -178,3 +178,7 @@ Um bom exercício para fixar o conceito: abra `tokens/color.json`, altere o valo
 
 - [Documentação oficial do Style Dictionary](https://styledictionary.com/)
 - [Especificação do W3C Design Tokens Community Group (DTCG)](https://www.designtokens.org/)
+
+## Licença
+
+Este repositório tem fins exclusivamente didáticos (material de aula) e está sob a licença [MIT](./LICENSE).
